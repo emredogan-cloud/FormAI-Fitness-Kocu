@@ -862,7 +862,7 @@ which is how CI was red for four commits before this session noticed.
    A `content-desc` for a bottom-sheet field resolved 900 px above the
    sheet, so `input text` went nowhere and the write looked like it had
    failed. Read the screenshot, not the dump, when a tap does nothing.
-39. **`app.pawdoc` now steals the foreground too**, alongside
+39. **Another installed app now steals the foreground too**, alongside
    `com.ehliyetegitim.ehliyet_akademi`. Force-stop both before a walk.
 40. **The content cache is one hour stale by design**, and reinstalling
    the APK does not clear it. A drop published minutes ago will not
