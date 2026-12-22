@@ -584,7 +584,7 @@ Redmi Note 12 (Android 13, a test account).
 4. **A merged semantics node can point somewhere the widget is not.**
    The squad-name field's bounds resolved 900 px above the sheet. Read
    the screenshot, not the dump, when a tap does nothing.
-5. **`app.pawdoc` steals the foreground** on the Redmi Note 8, the same
+5. **Another installed app steals the foreground** on the Redmi Note 8, the same
    way `com.ehliyetegitim.ehliyet_akademi` used to. Force-stop it before
    every verification run.
 6. **The content cache is one hour stale by design.** A drop published
